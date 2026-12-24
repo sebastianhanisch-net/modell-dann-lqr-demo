@@ -159,6 +159,8 @@ st.markdown(
 Zum Vergleich passt ein **Kritiker** (eine quadratische Funktion Q(x, u), die die Kosten jeder Stellgröße schätzt) **dieselben Daten** an und
 verbessert die Regel Schritt für Schritt, ohne neue Daten zu sammeln. **REINFORCE** lernt die Regel direkt aus Versuchen. Alle Läufe starten
 mit derselben Startregel.
+
+REINFORCE steht hier für ein Verfahren **in Anlehnung an** Williams (1992): Restkosten je Schritt, die Basislinie aus demselben Stapel, normierte, natürliche oder gekappte Schritte. Die Sätze der Arbeit werden nicht in Anspruch genommen.
 """
 )
 v = E.vergleich(name, n, sigma)

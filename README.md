@@ -28,6 +28,7 @@ der Strecke wissen, und wo die Rechnung nicht mehr stimmt.
 - **Kritiker auf denselben Daten:** eine quadratische Funktion Q(x, u), angepasst über die Bellman-Gleichung (LSTD); die Regel wird ohne neue Daten bis zu 15-mal verbessert.
 - **REINFORCE:** die Regel direkt aus Versuchen. Die Einstellung je Budget und Strecke ist auf eigenen Zufalls-Seeds abgestimmt und auf anderen gemessen.
 - Zufall: SplitMix64, Zufalls-Seeds sind angegeben. Die Daten einer Zelle sind für Modell und Kritiker dieselben.
+- **Zum Namen:** „REINFORCE“ steht hier für ein Verfahren in Anlehnung an Williams (1992, Machine Learning 8, 229–256, Abschnitte 4 bis 6), nicht für dessen Verfahren unverändert: Die Demo verrechnet je Schritt die Restkosten der Episode (in der Arbeit: eine Bewertung am Episodenende, den Fall je Schritt deutet sie nur an) und schätzt die Basislinie aus demselben Stapel (dort darf die Basislinie nicht von den Ausgaben der Politik abhängen). Auch normierte, natürliche oder gekappte Schritte gehen über ihre Form hinaus (dort hängt die Schrittweite höchstens von den Gewichten und der Zeit ab). Die Sätze der Arbeit nimmt die Demo deshalb nicht in Anspruch.
 
 ## Befunde (gemessen, keine Behauptungen)
 
