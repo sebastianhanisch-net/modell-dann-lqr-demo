@@ -81,6 +81,19 @@ aus (bei bekannten Kosten). Weiter unten stehen der Vergleich mit einem **Kritik
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/erst-messen-dann-rechnen-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Ein Wagen soll zum Ziel fahren, und eine Regel legt fest, wie stark er dabei beschleunigt. Statt diese Regel durch langes Probieren zu lernen, misst man zuerst, wie der Wagen auf eine Beschleunigung reagiert. Dann rechnet man aus, welche Regel dazu am günstigsten ist.
+
+Beim Messen muss die Beschleunigung ein wenig zufällig schwanken. Sonst hängt sie nur vom Zustand ab, und man kann nicht trennen, was der Zustand bewirkt und was der Eingriff. Die Rechnung setzt voraus, dass der Wagen gleichmäßig reagiert. Lässt der Antrieb bei großen Befehlen nach oder ist er begrenzt, kann das Ergebnis deutlich schlechter sein.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/erst-messen-dann-rechnen-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert Modell schätzen, dann rechnen", expanded=True):
     st.markdown(
         """
@@ -345,6 +358,24 @@ st.markdown(
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/erst-messen-dann-rechnen-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind die Kostenmatrizen $Q$ und $R$, eine Startregel $u = -K_0 x$ und Übergänge $(x, u, x')$ aus der Umgebung. Gesucht ist eine Regel $u = -Kx$ mit kleinen mittleren Kosten. Die Strecke selbst ist unbekannt, ihre lineare Form ist angenommen.
+
+| Symbol | Bedeutung |
+|---|---|
+| $x$, $u$ | Zustand (Abweichung vom Ziel) und Stellgröße |
+| $A$, $B$ | Matrizen der Strecke, die Schätzungen haben ein Dach |
+| $K$, $K_0$ | gelernte Regel und Startregel |
+| $\sigma$, $\varepsilon$ | Streuung des Würfelns und Würfelwert aus $N(0,1)$ |
+| $s$, $w$ | Streuung der Störung und Störung |
+| $J(K)$ | mittlere Kosten je Schritt der Regel |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/erst-messen-dann-rechnen-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Lesehilfe.** Gegeben: Kosten Q und R, eine Startregel und Übergänge aus der Umgebung. Gesucht: eine Regel u = −K x mit kleinen mittleren Kosten.
